@@ -1,0 +1,14 @@
+127.0.0.1 - - [01/May/2026 11:51:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 11:51:39] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 11:51:39] "GET /assets/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 11:51:40] "GET /api/stages.php?search=&category=all HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 11:51:40] code 404, message File not found
+127.0.0.1 - - [01/May/2026 11:51:40] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [01/May/2026 11:52:16] "GET /api/stages.php?search=Voting&category=all HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 11:52:50] "GET /api/stages.php?search=&category=all HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 12:01:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 12:01:47] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 12:01:47] "GET /assets/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 12:01:48] "GET /api/stages.php?search=&category=all HTTP/1.1" 200 -
+127.0.0.1 - - [01/May/2026 12:01:49] code 404, message File not found
+127.0.0.1 - - [01/May/2026 12:01:49] "GET /favicon.ico HTTP/1.1" 404 -
